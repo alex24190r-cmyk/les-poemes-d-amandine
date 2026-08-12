@@ -1,0 +1,5 @@
+const PASSWORD="poemes damandine";
+function unlock(){const v=document.getElementById("pass").value;const w=document.getElementById("wrong");if(v===PASSWORD){document.getElementById("passwordScreen").classList.add("hidden");document.getElementById("site").classList.remove("hidden");window.scrollTo(0,0)}else{w.textContent="Ce livre est réservé à Amandine 🌹";}}
+document.getElementById("pass").addEventListener("keydown",e=>{if(e.key==="Enter")unlock()});
+function showPoem(id){document.getElementById("book").classList.add("hidden");const view=document.getElementById("poemView");view.classList.remove("hidden");document.querySelectorAll(".poem").forEach(x=>x.classList.add("hidden"));document.getElementById(id).classList.remove("hidden");view.scrollIntoView({behavior:"smooth"})}
+function closePoem(){document.getElementById("poemView").classList.add("hidden");document.getElementById("book").classList.remove("hidden");document.getElementById("book").scrollIntoView({behavior:"smooth"})}

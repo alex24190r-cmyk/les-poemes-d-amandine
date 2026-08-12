@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pour Amandine 🌹</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="passwordScreen">
+  <div class="stars"></div>
+  <div class="login">
+    <div class="floating-rose">🌹</div>
+    <p class="small">UN PETIT MONDE RIEN QU'À TOI</p>
+    <h1>Pour Amandine</h1>
+    <p class="subtitle">Quelques pages que j'ai écrites spécialement pour toi.</p>
+    <input id="pass" type="password" placeholder="Entre ton mot de passe">
+    <button onclick="unlock()">Ouvrir ton livre ✨</button>
+    <p id="wrong"></p>
+  </div>
+</div>
+
+<div id="site" class="hidden">
+  <header class="hero">
+    <div class="moon">☾</div>
+    <div class="petals">🌹　✦　🌹　✧　🌹</div>
+    <p class="eyebrow">BIENVENUE DANS TON PETIT MONDE</p>
+    <h1>Les poèmes<br><span>d'Amandine</span></h1>
+    <p class="hero-text">Une histoire faite de mots, de roses, de magie et de rêves.</p>
+    <button class="gold-btn" onclick="document.getElementById('book').scrollIntoView({behavior:'smooth'})">Ouvrir le livre 📖</button>
+  </header>
+
+  <section id="book" class="book-section">
+    <div class="book-glow"></div>
+    <div class="book-cover">
+      <div class="cover-ornament">✦</div>
+      <p>LES PETITS MOTS DE</p>
+      <h2>AMANDINE</h2>
+      <div class="cover-line"></div>
+      <div class="cover-rose">🌹</div>
+      <p class="cover-bottom">À ouvrir quand tu veux sourire.</p>
+    </div>
+
+    <div class="poem-list">
+      <button class="poem-card" onclick="showPoem('p1')">
+        <span>🌹</span><div><b>Tes yeux</b><small>Quelques mots sur ce regard impossible à oublier.</small></div><i>→</i>
+      </button>
+      <button class="poem-card" onclick="showPoem('p2')">
+        <span>📖</span><div><b>Une page de plus</b><small>Parce que certaines histoires méritent de continuer.</small></div><i>→</i>
+      </button>
+      <button class="poem-card" onclick="showPoem('p3')">
+        <span>✨</span><div><b>Un peu de magie</b><small>Pour une personne qui rend les choses plus belles.</small></div><i>→</i>
+      </button>
+      <button class="poem-card" onclick="showPoem('p4')">
+        <span>🏎️</span><div><b>Toi & mes rêves</b><small>Une route, des roses et quelques rêves à deux.</small></div><i>→</i>
+      </button>
+    </div>
+  </section>
+
+  <section id="poemView" class="poem-view hidden">
+    <button class="back" onclick="closePoem()">← Retour au livre</button>
+    <article id="p1" class="poem hidden">
+      <div class="poem-symbol">🌹</div><p class="chapter">CHAPITRE I</p><h2>Tes yeux</h2>
+      <p>Tes yeux ont quelque chose que les mots ne savent pas expliquer,<br>
+      comme deux étoiles qu'on aurait oubliées dans la nuit.<br><br>
+      Je pourrais chercher mille façons de les décrire,<br>
+      mais aucune ne serait assez belle pour dire<br>
+      ce qu'ils provoquent quand ils croisent les miens.<br><br>
+      Alors je préfère simplement les regarder,<br>
+      et garder ce moment quelque part,<br>
+      entre un sourire et un battement de cœur.</p>
+    </article>
+
+    <article id="p2" class="poem hidden">
+      <div class="poem-symbol">📖</div><p class="chapter">CHAPITRE II</p><h2>Une page de plus</h2>
+      <p>Si ma vie était un livre,<br>
+      j'aimerais que tu sois une page que je relis souvent.<br><br>
+      Pas parce qu'elle raconte une histoire parfaite,<br>
+      mais parce qu'elle possède quelque chose de rare :<br>
+      un sourire qui donne envie de continuer.<br><br>
+      Et si le destin écrivait la suite,<br>
+      je lui demanderais simplement<br>
+      de ne pas tourner trop vite la dernière page.</p>
+    </article>
+
+    <article id="p3" class="poem hidden">
+      <div class="poem-symbol">✨</div><p class="chapter">CHAPITRE III</p><h2>Un peu de magie</h2>
+      <p>Il existe des endroits remplis de magie,<br>
+      des vieux livres, des étoiles et des histoires incroyables.<br><br>
+      Mais parfois, il suffit simplement<br>
+      de rencontrer une personne qui change l'ambiance d'une journée<br>
+      sans même essayer.<br><br>
+      Et peut-être que la vraie magie,<br>
+      ce n'est pas dans les sorts ou les légendes,<br>
+      mais dans les personnes qui rendent les souvenirs plus beaux.</p>
+    </article>
+
+    <article id="p4" class="poem hidden">
+      <div class="poem-symbol">🏎️🌹</div><p class="chapter">CHAPITRE IV</p><h2>Toi & mes rêves</h2>
+      <p>Une belle voiture, une route, le coucher du soleil,<br>
+      quelques roses posées sur le siège d'à côté.<br><br>
+      Mais au fond, même le plus beau des rêves<br>
+      ne vaut pas grand-chose sans quelqu'un avec qui le partager.<br><br>
+      Alors je garderai les belles voitures,<br>
+      les voyages et les rêves dans un coin de ma tête,<br>
+      et peut-être qu'un jour,<br>
+      on écrira ensemble une histoire encore plus jolie.</p>
+    </article>
+  </section>
+
+  <section class="dreams">
+    <div class="dream-card"><span>🌹</span><h3>Des roses</h3><p>Pour les petits détails qui rendent une histoire plus jolie.</p></div>
+    <div class="dream-card"><span>🪄</span><h3>De la magie</h3><p>Pour garder une petite touche de merveilleux dans chaque page.</p></div>
+    <div class="dream-card"><span>🏎️</span><h3>Des rêves</h3><p>Parce qu'il faut toujours garder une place pour les grands rêves.</p></div>
+  </section>
+
+  <footer>🌹　📖　✨　🏎️<br><small>Créé avec beaucoup de soin, spécialement pour Amandine.</small></footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
